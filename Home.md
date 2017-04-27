@@ -1,0 +1,1 @@
+Dagur 1: Plönnuðum hvernig þetta á að líta út, litaþema, hvað á þetta að fjalla um, stíll og hvaða síður eiga að vera. Byrjuðum síðan aðeins að vinna.
